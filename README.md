@@ -1,0 +1,2 @@
+# DocuMind
+"DocuMind" – An Interactive PDF/Video Tutor (Best for AI Integration)  The Concept: Users upload a boring PDF textbook or a YouTube lecture link. Your app uses AI (OpenAI API) to generate an interactive quiz, create flashcards, and explain complex paragraphs in "plain English" via a chat interface.  Why it's great: It showcases AI skills (RAG - Retrieval Augmented Generation) which is the #1 hiring demand right now.  Monetization: Credit-b
